@@ -23,7 +23,7 @@ services:
     command: [github-token, serve]
     restart: unless-stopped
     environment:
-      REPOSITORY: ${REPOSITORY:-calumrees99/bookings}
+      REPOSITORY: ${REPOSITORY:-calumrees99/ai-software-factory}
     volumes:
       - github-key:/var/lib/github-key
       - github-token:/run/github-token
@@ -41,7 +41,7 @@ services:
     command: [auto-merge]
     restart: unless-stopped
     environment:
-      REPOSITORY: ${REPOSITORY:-calumrees99/bookings}
+      REPOSITORY: ${REPOSITORY:-calumrees99/ai-software-factory}
     volumes:
       - github-token:/run/github-token:ro
     cap_drop: [ALL]
@@ -56,7 +56,7 @@ services:
     entrypoint: [start]
     command: [claude]
     environment:
-      REPOSITORY: ${REPOSITORY:-calumrees99/bookings}
+      REPOSITORY: ${REPOSITORY:-calumrees99/ai-software-factory}
     volumes:
       - github-token:/run/github-token:ro
       - workspace:/workspace
@@ -76,7 +76,7 @@ services:
     command: [worker]
     restart: unless-stopped
     environment:
-      REPOSITORY: ${REPOSITORY:-calumrees99/bookings}
+      REPOSITORY: ${REPOSITORY:-calumrees99/ai-software-factory}
       # At a plan limit, wait for the reset instead of failing.
       CLAUDE_CODE_RETRY_WATCHDOG: "1"
       WORKER: worker-1
@@ -101,7 +101,7 @@ services:
     profiles: [worker-2]
     restart: unless-stopped
     environment:
-      REPOSITORY: ${REPOSITORY:-calumrees99/bookings}
+      REPOSITORY: ${REPOSITORY:-calumrees99/ai-software-factory}
       # At a plan limit, wait for the reset instead of failing.
       CLAUDE_CODE_RETRY_WATCHDOG: "1"
       WORKER: worker-2

@@ -7,7 +7,7 @@
 # Usage: powershell -ExecutionPolicy Bypass -File .\Enable-SpecApprovedCheck.ps1
 
 param(
-    [string]$Repository = 'calumrees99/bookings'
+    [string]$Repository = 'calumrees99/ai-software-factory'
 )
 
 Set-StrictMode -Version Latest

@@ -8,7 +8,7 @@
 # Usage: powershell -ExecutionPolicy Bypass -File .\scripts\Set-ClaudeIdentity.ps1
 
 param(
-    [string]$Repository = 'calumrees99/bookings',
+    [string]$Repository = 'calumrees99/ai-software-factory',
     [string]$AppName = "$($Repository.Split('/')[0])-claude",
     [int]$Port = 8765
 )

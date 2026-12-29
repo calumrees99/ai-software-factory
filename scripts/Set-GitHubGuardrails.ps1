@@ -11,7 +11,7 @@
 # .\scripts\Set-GitHubGuardrails.ps1 -OwnerApproval:$false
 
 param(
-    [string]$Repository = 'calumrees99/bookings',
+    [string]$Repository = 'calumrees99/ai-software-factory',
     [switch]$OwnerApproval,
     [switch]$AutoMerge
 )
